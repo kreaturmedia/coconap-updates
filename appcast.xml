@@ -4,6 +4,16 @@
     <title>Coconap</title>
     <!-- ITEMS -->
     <item>
+      <title>Coconap 0.1.1</title>
+      <pubDate>Tue, 15 Dec 2026 19:08:00 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Neu: Die Timeline läuft beim Abspielen mit und hält den Playhead bei zwei Dritteln.
+Neu: Coconap fragt bei jedem Start nach Updates und zeigt, was neu ist.]]></description>
+      <enclosure url="https://github.com/kreaturmedia/coconap-updates/releases/download/v0.1.1/Coconap-0.1.1.dmg" sparkle:edSignature="BoL1zs+AX3kXb2QcwPjujzp7aBYK+ve6b0ZqPd4SA2gYSqjvFcqwYrm7rVJaS+rl8eB95kvQalhwZiAMluP2AA==" length="40404464" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Coconap 0.1.0</title>
       <pubDate>Tue, 15 Dec 2026 11:18:46 +0000</pubDate>
       <sparkle:version>14</sparkle:version>
