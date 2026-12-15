@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Coconap</title>
+    <!-- ITEMS -->
+    <item>
+      <title>Coconap 0.1.0</title>
+      <pubDate>Tue, 15 Dec 2026 11:18:46 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Erste Version mit automatischen Updates. Behoben: Hänger beim Wechsel zum Schnitt und beim Ausschalten des Replay-Puffers, „Stimme klar“ lädt endlos, fehlende Wellenformen. Neu: Timeline-Höhe passt sich dem Fenster an, Vollbild bis neben die Notch.]]></description>
+      <enclosure url="https://github.com/kreaturmedia/coconap-updates/releases/download/v0.1.0/Coconap-0.1.0.dmg" sparkle:edSignature="Vqskj6HWGjUlTIjJuyndHr/MBcGhYuu31uzevM34SwCNIPdmO5Bx4JuUpJFOpxKUm/yGgTq3Fsu9FibLp6eVCQ==" length="40132881" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
