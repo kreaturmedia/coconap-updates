@@ -4,6 +4,27 @@
     <title>Coconap</title>
     <!-- ITEMS -->
     <item>
+      <title>Coconap 0.2.0</title>
+      <pubDate>Thu, 17 Dec 2026 16:46:56 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Neu: Hintergrund entfernen ohne Greenscreen, live und im Schnitt.
+Neu: Videos im Schnitt stabilisieren.
+Neu: Auto-Reframe, der Ausschnitt folgt automatisch dem Gesicht oder dem Hauptobjekt.
+Neu: Animationen und Bauchbinden für Texte im Schnitt.
+Neu: Fläche, Kontur und Schatten für Untertitel und Texte, auch für einzelne Untertitel.
+Neu: Einstellungen für mehrere Clips gleichzeitig ändern, kopieren und einfügen.
+Neu: Eigener Speicherort für Exporte, die Dateigröße steht vorab da.
+Neu: Schnitt-Layout für Hochformat mit der Vorschau rechts.
+Verbessert: Schmale Clips in der Timeline bleiben lesbar, beim Zoomen bleibt der Playhead an seinem Platz.
+Verbessert: Die Klinge rastet am Playhead und an Clip-Kanten ein.
+Behoben: Das Kamerabild flackert nicht mehr schwarz.
+Behoben: In Untertiteln und Transkript fehlen keine Sätze mehr.
+Behoben: Aufnahmen ruckeln nicht mehr, wenn der Replay-Puffer läuft.]]></description>
+      <enclosure url="https://github.com/kreaturmedia/coconap-updates/releases/download/v0.2.0/Coconap-0.2.0.dmg" sparkle:edSignature="FNeDJ9NfFzznlbf2Yu5oPe0BFAhn6bgCcVAjZsD4NrIm5d69H3FIN9Eudv7JTp0LhxdlocJpkHPnkhjlP3NYAw==" length="79454926" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Coconap 0.1.1</title>
       <pubDate>Tue, 15 Dec 2026 19:08:00 +0000</pubDate>
       <sparkle:version>15</sparkle:version>
