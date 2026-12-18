@@ -4,6 +4,29 @@
     <title>Coconap</title>
     <!-- ITEMS -->
     <item>
+      <title>Coconap 0.2.1</title>
+      <pubDate>Fri, 18 Dec 2026 12:20:14 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Neu: Neue Startseite mit gleich großen Kacheln und „Weitermachen“.
+Neu: Echtes macOS-Vollbild mit eigenem Space und Mission Control.
+Verbessert: Szenen fragen vor dem Löschen nach.
+Verbessert: Beim Beenden während eines Exports fragt Coconap nach.
+Verbessert: Globale Hotkeys wirken nur im Studio, Aufnahme stoppen geht überall.
+Verbessert: Gehaltene Hotkeys lösen nur einmal aus.
+Verbessert: Export lässt sich abbrechen und hängt nicht mehr bei voller Festplatte.
+Behoben: Updates starten Coconap wieder neu, statt bei „startet gleich neu“ stehen zu bleiben.
+Behoben: Beim Beenden während einer Aufnahme wird die Datei sauber abgeschlossen.
+Behoben: Die Rauschunterdrückung verzögert den Ton nicht mehr.
+Behoben: Desktop-Ton hat beim Szenenwechsel keine Lücke mehr.
+Behoben: Entfernen von Sounds, Logos, LUTs und Overlays löscht die Datei nicht mehr.
+Behoben: Live-Fokus, Live-Framing und Zähne weißen hängen nicht mehr.
+Behoben: Im Schnitt erscheint die Wellenform bei allen Clips derselben Datei.
+Behoben: Co-Live-Gespräche laufen weiter, wenn der Dienst kurz ausfällt.]]></description>
+      <enclosure url="https://github.com/kreaturmedia/coconap-updates/releases/download/v0.2.1/Coconap-0.2.1.dmg" sparkle:edSignature="a3v/tQamgeiZQjkr+CiEdCgH8msW+dmZ88RgwNyiXc4X5V3UDGQXkSiCBalRLVYhoXID3wsHuBT63LBFwKF6AQ==" length="79470343" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Coconap 0.2.0</title>
       <pubDate>Thu, 17 Dec 2026 16:46:56 +0000</pubDate>
       <sparkle:version>17</sparkle:version>
