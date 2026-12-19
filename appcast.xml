@@ -4,6 +4,18 @@
     <title>Coconap</title>
     <!-- ITEMS -->
     <item>
+      <title>Coconap 0.3.0</title>
+      <pubDate>Sat, 19 Dec 2026 15:19:33 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Neu: Virtuelles Mikrofon „Coconap Audio“ für Zoom, TikTok LIVE Studio und andere Programme.
+Neu: Einladungen zu einem Co-Live direkt in Coconap annehmen.
+Neu: Untertitel mit einstellbarer Glow-Farbe, Glow-Stärke und Konturfarbe.
+Verbessert: Der Mixer zeigt, wenn ein Mikrofon stumm ist.]]></description>
+      <enclosure url="https://github.com/kreaturmedia/coconap-updates/releases/download/v0.3.0/Coconap-0.3.0.dmg" sparkle:edSignature="OixHFR/vu9zLwh9Ly+1L7tBBYTjINfPVw/chQCtvOQDxUaUEvYhFFNf7xTXz59Zr+C6Qb3/qsM7dGTxPlNXCBQ==" length="80036439" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Coconap 0.2.2</title>
       <pubDate>Sat, 19 Dec 2026 07:29:47 +0000</pubDate>
       <sparkle:version>19</sparkle:version>
