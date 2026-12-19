@@ -4,6 +4,21 @@
     <title>Coconap</title>
     <!-- ITEMS -->
     <item>
+      <title>Coconap 0.2.2</title>
+      <pubDate>Sat, 19 Dec 2026 07:29:47 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Neu: Animierte Vorlagen für Intro, Pause und Outro, in 16:9 und 9:16.
+Neu: Sieben Designs für den Spielstand, passend zu den Tor-Animationen.
+Neu: Ein gemeinsamer Look für Spielstand, Tor-Animation und Intro, Pause und Outro.
+Neu: Heim und Gast mit einem Klick tauschen.
+Neu: Tor-Sound für jedes Team einzeln abschaltbar.
+Neu: „Im Schnitt öffnen“ fragt nach dem Format des Projekts, 16:9 oder 9:16.
+Verbessert: Beim Durchschalten der Bauchbinden wird keine mehr ungewollt eingeblendet.]]></description>
+      <enclosure url="https://github.com/kreaturmedia/coconap-updates/releases/download/v0.2.2/Coconap-0.2.2.dmg" sparkle:edSignature="bToyULhmocJPQ7nQXC7BeVNqcQyaEcAuqlA+qhT/tZBvcd8nzk9o3FsM6qJEWERxjcxegbE8kciSd9xmyZenCA==" length="80077125" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Coconap 0.2.1</title>
       <pubDate>Fri, 18 Dec 2026 12:20:14 +0000</pubDate>
       <sparkle:version>18</sparkle:version>
