@@ -4,6 +4,30 @@
     <title>Coconap</title>
     <!-- ITEMS -->
     <item>
+      <title>Coconap 0.4.0</title>
+      <pubDate>Tue, 22 Dec 2026 00:10:07 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Neu: Direkt live gehen zu YouTube (mit Stream-Schlüssel), Twitch oder einem eigenen Server, auch zu mehreren Zielen gleichzeitig.
+Neu: Twitch-Chat direkt in Coconap, auch als eigenes Fenster.
+Neu: Look „Modern Dynamic“ für Spielstand, Tor-Animation, Bauchbinde und Intro, Pause und Outro.
+Neu: Fünf Untertitel-Vorlagen mit großem Schlagwort, Farbverläufe und Untertitel-Stile für Texte.
+Neu: Füllmethoden für Bilder, Videos und Texte im Schnitt.
+Neu: Sound-Bibliothek mit Kategorien und Favoriten.
+Neu: Startseite mit deinem Namen und Logo und dem Bereich „Noch nicht geschnitten“.
+Neu: Programmbild im eigenen Fenster statt nur auf einem zweiten Monitor.
+Neu: Echo unterdrücken, wenn der Ton über die Mac-Lautsprecher läuft.
+Neu: Desktop-Ton über das virtuelle Mikrofon mitsenden.
+Neu: Hervorhebungen in Untertiteln und Texten mit eigener Schrift, Größe und Formatierung.
+Verbessert: Quellen lassen sich in der Liste je Format (16:9 und 9:16) ein- und ausblenden.
+Verbessert: Beim Kürzen in der Timeline zeigt die Vorschau die Schnittkante.
+Verbessert: Vorschaubilder in der Medienübersicht sind kleiner, gleich hoch und im Originalformat.
+Verbessert: Die Schriftauswahl öffnet sich gleich bei der gewählten Schrift.
+Behoben: Eigene Sounds fehlten in Aufnahmen mit Desktop-Audio.]]></description>
+      <enclosure url="https://github.com/kreaturmedia/coconap-updates/releases/download/v0.4.0/Coconap-0.4.0.dmg" sparkle:edSignature="1YofY45fC2ccVALGspKzcoCfriyZnO5VHidkYPMmVCqkK0tQyLI4vojURJD2jSDEnK/I7dLjFEI+SXgdNcdlAQ==" length="81668127" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Coconap 0.3.0</title>
       <pubDate>Sat, 19 Dec 2026 15:19:33 +0000</pubDate>
       <sparkle:version>20</sparkle:version>
