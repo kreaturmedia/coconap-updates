@@ -4,6 +4,34 @@
     <title>Coconap</title>
     <!-- ITEMS -->
     <item>
+      <title>Coconap 0.6.0</title>
+      <pubDate>Sat, 26 Dec 2026 00:25:30 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Neu: Das Atelier. Plane Videos als Drehbuch mit Notizen, Ablauf, Prompter-Text, Medien und LUT, nimm direkt daraus auf und öffne alles zusammen im Schnitt.
+Neu: Sendungen im Atelier. Livestreams vorab einrichten und das Studio fertig vorbereitet öffnen.
+Neu: Mit einem Klick wird aus deinem Drehbuch ein fertiger Prompt, mit dem dir eine KI deiner Wahl den Prompter-Text schreibt.
+Neu: Prompter auf dem externen Monitor oder im eigenen Fenster, mit festem Tempo oder passend zu deiner Stimme (Stimme ab macOS 26).
+Neu: 288 eigene Emojis und Farbflächen im Schnitt.
+Neu: Animationen im Schnitt auch für Videos, Bilder, Farbflächen und Kombinationsclips.
+Neu: Eigene Marker im Schnitt, Safe Zones für 9:16 und Kürzen mit den Tasten Q und W.
+Neu: Visuals und Framing-Medien automatisch einblenden lassen.
+Neu: Quellen und Visuals in der Studio-Vorschau frei drehen.
+Neu: Pegelanzeige in der Quellenliste bei Videos und Co-Live-Gästen.
+Neu: Logo in den Assets mit einem großen Knopf ein- und ausblenden.
+Verbessert: Neue Startseite mit großen Kacheln und deinen letzten Projekten im passenden Format.
+Verbessert: Projekte und Aufnahmen per Rechtsklick auf der Startseite öffnen, im Finder zeigen oder löschen.
+Verbessert: Bilder und Videos für Intro, Pause und Outro direkt in den Assets importieren.
+Verbessert: Visuals auch in den Assets mit einem Klick ein- und ausblenden. Gelöschte Visuals verschwinden überall.
+Verbessert: Lösch-Dialoge lassen sich mit Enter bestätigen.
+Verbessert: Konnte Coconap nicht nach Updates suchen, versucht es das nach einem Netzwerkwechsel von selbst noch einmal.
+Behoben: Beim Schließen oder Löschen eines Schnitt-Projekts konnten Dateien eines anderen Projekts im Papierkorb landen.
+Behoben: Videos starten nicht mehr von selbst, wenn du das Studio öffnest.
+Behoben: Ausgeblendete Videos sind nicht mehr zu hören, und während Intro, Pause und Outro sind die Videos der Szene stumm.]]></description>
+      <enclosure url="https://github.com/kreaturmedia/coconap-updates/releases/download/v0.6.0/Coconap-0.6.0.dmg" sparkle:edSignature="+iYSgVdEVVKYj51R7ZKrh9oYzIxsGwGTDpdKICIrUGPVNj9YfJ3MFkgQxPw7ZIehXypDej+VmeH4lpoI7rVoBQ==" length="86439962" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Coconap 0.5.0</title>
       <pubDate>Tue, 22 Dec 2026 11:05:16 +0000</pubDate>
       <sparkle:version>22</sparkle:version>
